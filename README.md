@@ -11,7 +11,7 @@ Modern and responsive e-commerce website built with a focus on clean UI, smooth 
 * Category navigation
 * Search and filtering
 * Shopping cart functionality
-* Interactive product cards
+* Interactive product cards 
 * Modern hover and transition effects
 * Fast and optimized user experience
 
